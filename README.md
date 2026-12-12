@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/giovannybrandao" target="_blank">
+  <a href="" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://x.com/GGStartZ" target="_blank">
@@ -23,7 +23,7 @@
 - 💻 Estudando **Engenharia de IA**.
 - 🤝 Buscando colaborar em **projetos com Inteligência Artificial**.
 - 💬 Me pergunte sobre **a minha transição de carreira**.
-- 📫 Como me encontrar: **giovannygomesbrandao@gmail.com**
+- 📫 Como me encontrar: ****
 - 😄 Pronomes: **Ele/Dele**.
 
 ---
