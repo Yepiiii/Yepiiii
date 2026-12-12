@@ -1,4 +1,4 @@
-<h1 align="center">Olá, eu sou Giovanny Gomes Brandão! 👋</h1>
+<h1 align="center">Olá, eu sou ! 👋</h1>
 <p align="center">
   <em>Entusiasta de Inteligência Artificial</em>
 </p>
@@ -48,12 +48,12 @@
 ## 📊 Minhas Estatísticas do GitHub
 
 <p align="center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=Yepiiii&show_icons=true&locale=pt-br&theme=tokyonight&v=1" alt="Estatísticas do GitHub de Giovanny" />
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yepiiii&layout=compact&locale=pt-br&theme=tokyonight&v=1" alt="Linguagens mais usadas por Giovanny" />
+  <img align="center" src="https://github-readme-stats.vercel.app/api?username=&show_icons=true&locale=pt-br&theme=tokyonight&v=1" alt="Estatísticas do GitHub de " />
+  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=&layout=compact&locale=pt-br&theme=tokyonight&v=1" alt="Linguagens mais usadas por " />
 </p>
 
 ## 🐍 Minha Cobrinha de Contribuições
 
 <p align="center">
-  <img src="https://github.com/Yepiiii/Yepiiii/blob/output/github-contribution-grid-snake.svg" alt="Snake animation" />
+  <img src="https://github.com///blob/output/github-contribution-grid-snake.svg" alt="Snake animation" />
 </p>
